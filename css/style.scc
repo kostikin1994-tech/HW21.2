@@ -1,0 +1,67 @@
+
+/* Общие настройки страницы */
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Боковое меню */
+.sidebar {
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Ссылки бокового меню */
+.sidebar .nav-link {
+    color: #ffffff;
+    font-size: 14px;
+    padding: 8px 10px;
+    border-radius: 4px;
+}
+
+/* Наведение на пункты меню */
+.sidebar .nav-link:hover {
+    background-color: #343a40;
+}
+
+/* Активный пункт меню */
+.sidebar .nav-link.active {
+    background-color: #0d6efd;
+}
+
+/* Нижняя часть бокового меню */
+.sidebar-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+}
+
+/* Основная область страницы */
+.content-panel {
+    min-height: calc(100vh - 48px);
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 30px;
+}
+
+/* Карточки товаров */
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Заглушка изображения в каталоге */
+.placeholder-image {
+    height: 180px;
+    background-color: #55595c;
+    color: #ffffff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Заголовки страниц */
+.content-panel h1 {
+    font-weight: 400;
+}
